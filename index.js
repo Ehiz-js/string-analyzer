@@ -1,8 +1,7 @@
 import express from "express";
 import bodyParser from "body-parser";
 import crypto from "crypto";
-import { log } from "console";
-import { type } from "os";
+import dotenv from "dotenv";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
